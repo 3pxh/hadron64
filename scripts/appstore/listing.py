@@ -12,7 +12,7 @@ What it sets:
   Pricing        free, in every territory
   Tips           three consumables ($1, $3, $5): names per language, price, territories, review screenshot
   TestFlight     beta app description, feedback email, beta review contact; groups "Internal" (every
-                 build, testers copied from another app's internal group) and "Friends" (external, public link)
+                 build, the account's App Store Connect users as testers) and "Friends" (external, public link)
 Screenshots and the app preview: upload_media.py. Not in the API (do these on the website): App Privacy
 ("Data Not Collected"), and attaching the purchase to the version on first submission.
 Credentials: asc.py.
@@ -259,17 +259,15 @@ def testflight(contact):
             g = asc.call("POST", "/v1/betaGroups", {"data": {"type": "betaGroups",
                          "attributes": {"name": "Internal", "isInternalGroup": True, "hasAccessToAllBuilds": True},
                          "relationships": {"app": {"data": {"type": "apps", "id": APP}}}}})["data"]
-            # The same people as another app's internal group (internal testers are App Store Connect users).
-            testers = []
-            for app in asc.get_all("/v1/apps?limit=50"):
-                for og in asc.get_all(f"/v1/apps/{app['id']}/betaGroups"):
-                    if app["id"] != APP and og["attributes"]["isInternalGroup"]:
-                        testers += [t["id"] for t in asc.get_all(f"/v1/betaGroups/{og['id']}/betaTesters")]
-            testers = sorted(set(testers))
-            added = testers and asc.call("POST", f"/v1/betaGroups/{g['id']}/relationships/betaTesters",
-                                         {"data": [{"type": "betaTesters", "id": t} for t in testers]}, ok=(409,))
-            print(f"    {len(testers)} internal tester(s) added" if added else
-                  "    add yourself to Internal on the website (TestFlight > Internal > Testers)")
+            # Internal testers must be App Store Connect users: add every user of the account.
+            added = 0
+            for u in asc.get_all("/v1/users"):
+                a = u["attributes"]
+                added += asc.call("POST", "/v1/betaTesters", {"data": {"type": "betaTesters", "attributes": {
+                    "email": a["username"], "firstName": a["firstName"], "lastName": a["lastName"]},
+                    "relationships": {"betaGroups": {"data": [{"type": "betaGroups", "id": g["id"]}]}}}},
+                    ok=(409,)) is not None
+            print(f"    {added} internal tester(s) added")
     else:
         say("group Internal", False)
     if "Friends" not in groups:

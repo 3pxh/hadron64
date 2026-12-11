@@ -53,7 +53,8 @@ def main():
         # Internal groups with "all builds" get every build on their own.
         if a["isInternalGroup"] and a.get("hasAccessToAllBuilds"):
             continue
-        asc.call("POST", f"/v1/betaGroups/{g['id']}/relationships/builds", {"data": [{"type": "builds", "id": bid}]})
+        # From the build's side: the group's /relationships/builds answers 404 for a fresh build.
+        asc.call("POST", f"/v1/builds/{bid}/relationships/betaGroups", {"data": [{"type": "betaGroups", "id": g["id"]}]})
     print(f"build {build}: notes set; groups: {', '.join(g['attributes']['name'] for g in groups) or 'none'}")
 
     if "--review" in sys.argv:

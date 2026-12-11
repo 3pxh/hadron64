@@ -23,6 +23,10 @@ Apple account in Xcode. After the upload, `scripts/appstore/testflight_publish.p
 
 `ITSAppUsesNonExemptEncryption` is `false` in `project.yml`, so no export-compliance question.
 
+If the export fails with `errSecInternalComponent`, codesign couldn't use the distribution key without a
+keychain prompt: run the script from Terminal and choose Always Allow. If the upload worked but adding the
+build to groups failed, rerun `python3 scripts/appstore/testflight_publish.py N build/testflight/notes-N.txt`.
+
 ## Listing
 
 All copy lives in `scripts/appstore/metadata.py`, in the 20 app languages (es is used for Spain and
@@ -79,5 +83,5 @@ The current recording predates the table redesign and uses the retired `simple3`
 ## Only on the website
 
 - **App Privacy**: Data Not Collected.
-- Add yourself to the **Internal** group's testers if `listing.py` couldn't.
+
 - On first submission, attach the three tips to version 1.0.
