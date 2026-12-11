@@ -70,7 +70,7 @@ def _open(req, timeout):
                 return resp.read()
         except urllib.error.HTTPError:
             raise
-        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+        except (urllib.error.URLError, OSError) as e:  # OSError covers socket.timeout on 3.9
             if attempt == 4:
                 raise
             print(f"  network error ({e}), retrying")
