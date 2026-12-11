@@ -4,7 +4,8 @@
 #   scripts/testflight.sh              archive, upload, tag build-N, then publish it (notes + groups)
 #   scripts/testflight.sh --no-upload  archive and export locally only (build/testflight/)
 #
-# Uses the Apple account signed in to Xcode (Settings > Accounts) and automatic signing.
+# Signs automatically. Authenticates with the App Store Connect API key in ~/.appstoreconnect (see
+# scripts/appstore/asc.py) when there is one, otherwise with the Apple account in Xcode > Settings > Accounts.
 # The build number is the commit count on this branch, so a newer commit always uploads higher,
 # as App Store Connect requires: commit before uploading again. The working tree must be clean,
 # so the build is exactly the tagged commit.
@@ -31,15 +32,22 @@ if [ -z "$UPLOAD" ]; then
   sed 's/<string>upload<\/string>/<string>export<\/string>/' scripts/ExportOptions.plist > "$OPTS"
 fi
 ARCHIVE=build/testflight/Hadron64.xcarchive
+AUTH=
+if [ -f "$HOME/.appstoreconnect/hive.env" ]; then
+  KEY_ID=$(sed -n 's/^ASC_KEY_ID=//p' "$HOME/.appstoreconnect/hive.env" | tr -d '"')
+  ISSUER=$(sed -n 's/^ASC_ISSUER_ID=//p' "$HOME/.appstoreconnect/hive.env" | tr -d '"')
+  KEY="$HOME/.appstoreconnect/private_keys/AuthKey_$KEY_ID.p8"
+  [ -f "$KEY" ] && AUTH="-authenticationKeyPath $KEY -authenticationKeyID $KEY_ID -authenticationKeyIssuerID $ISSUER"
+fi
 
 xcodegen generate --quiet
 echo "== archiving Hadron 64 $VERSION (build $BUILD)"
 rm -rf "$ARCHIVE"
 xcodebuild -project Hadron64.xcodeproj -scheme Hadron64 -configuration Release \
   -destination 'generic/platform=iOS' -archivePath "$ARCHIVE" -derivedDataPath build/testflight/derived \
-  -allowProvisioningUpdates CURRENT_PROJECT_VERSION="$BUILD" archive -quiet
+  -allowProvisioningUpdates $AUTH CURRENT_PROJECT_VERSION="$BUILD" archive -quiet
 xcodebuild -exportArchive -archivePath "$ARCHIVE" -exportOptionsPlist "$OPTS" \
-  -exportPath build/testflight/export -allowProvisioningUpdates -quiet
+  -exportPath build/testflight/export -allowProvisioningUpdates $AUTH -quiet
 
 if [ -z "$UPLOAD" ]; then
   echo "== exported to build/testflight/export"; exit 0
