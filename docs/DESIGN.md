@@ -32,7 +32,7 @@ Every dot has a black outline.
 | Remainder, Remainder Matching, Set Size | `Training/DrillScreens.swift` + `Training/Drills.swift` |
 | Tutorial | `Training/Tutorial.swift` |
 | Multiplayer | `Views/MultiplayerScreen.swift` |
-| Support / unlock | `Store/SupportView.swift` + `Store/Supporter.swift` |
+| Support (tips) | `Store/SupportView.swift` + `Store/TipJar.swift` |
 | Statistics | `Stats/StatisticsView.swift` |
 
 Play shows only which cards are picked: no indicator of the dots left over. When a set is found, its
@@ -94,25 +94,26 @@ Up to four people around one phone lying flat. Anyone taps cards; a collected se
 the set and its cards. Each edge has a score strip turned to face its player. Multiplayer games don't
 go into Statistics.
 
-## Supporter unlock
+## Tips
 
-One non-consumable in-app purchase, `com.hoqqanen.hadron64.supporter` (StoreKit 2, `Supporter`).
-Each training mode is free 3 times per calendar day and multiplayer once; Free Play, Time Trial and
-the tutorial are always free. Nothing shows until a mode's plays are used up; then it gets a small
-lock and tapping it opens the unlock sheet. Home's "Support the Game" opens the same purchase.
-Replaying Simple Cards or multiplayer from the results screen counts as another play.
-`StoreKit/Hadron64.storekit` backs purchases when running from Xcode.
+Every mode is free, with no limits. Home's "Support the Game" opens the Support sheet: three consumable
+tips (`com.hoqqanen.hadron64.tip1|tip3|tip5`, $1/$3/$5; StoreKit 2, `TipJar`) that unlock nothing, plus
+a link to rate the app. Names and prices come from the App Store; if they can't load, the sheet says so
+and offers Try again. `StoreKit/Hadron64.storekit` backs purchases when running from Xcode.
 
 ## Localization
 
-All UI text lives in `Hadron64/Localizable.xcstrings` (plus `InfoPlist.xcstrings`), generated from
-`scripts/l10n/translations.py` for 20 languages, with plural variants where a language needs them.
-Write UI strings as literals passed to SwiftUI (`Text("…")`, `Label("…", …)`) or `String(localized:)`,
-then re-export and rebuild the catalogs:
+All UI text lives in `Hadron64/Localizable.xcstrings` (plus `InfoPlist.xcstrings`), in 20 languages, with
+plural variants where a language needs them. Write UI strings as literals passed to SwiftUI (`Text("…")`,
+`Label("…", …)`) or `String(localized:)`, and add their translations to the catalog.
+
+`scripts/l10n/translations.py` was the catalog's original source, but the catalog has since gained
+translations that file lacks (Extra Hard, Game Center, accessibility labels…). `build_catalogs.py` rewrites
+the catalog from the file alone, so don't run it to write; use it with an xliff only to list gaps:
 
 ```sh
 xcodebuild -exportLocalizations -project Hadron64.xcodeproj -localizationPath build/loc -exportLanguage en
-python3 scripts/l10n/build_catalogs.py "build/loc/en.xcloc/Localized Contents/en.xliff"   # lists missing keys
+python3 scripts/l10n/build_catalogs.py "build/loc/en.xcloc/Localized Contents/en.xliff"   # also rewrites: revert
 ```
 
 Cards, the table, dot rows and the multiplayer board use `fixedCardLayout()` so right-to-left
@@ -149,6 +150,6 @@ Debug builds accept launch arguments for screenshots and testing:
   the clock forward, press the hint, leave a partial selection (or enter remainder dots).
 - `-debugAutoplay 0.9` plays a whole deck, one tap every 0.9s (for the app preview video).
 - `-debugSeedStats YES` shows six weeks of generated stats (in memory only).
-- `-debugSupporter YES` acts as if the unlock was bought.
+- `-debugScreen support -debugPrice 1` shows the Support sheet with placeholder tips (for the review screenshot).
 
 App Store assets: see [APPSTORE.md](APPSTORE.md).

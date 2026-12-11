@@ -8,8 +8,6 @@ struct GameScreen: View {
     @State private var paused = false
     @AppStorage("hidesFreePlayClock") private var hidesClock = false
     @Environment(StatsStore.self) private var stats
-    @Environment(Supporter.self) private var supporter
-    @State private var showsUnlock = false
     @Environment(\.dismiss) private var dismiss
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.uiScale) private var s
@@ -44,7 +42,6 @@ struct GameScreen: View {
                     .transition(.opacity.combined(with: .scale(scale: 0.96)))
             }
         }
-        .sheet(isPresented: $showsUnlock) { SupportView(reason: .dailyLimit) }
         .animation(.easeInOut(duration: 0.25), value: paused)
         .animation(.spring(duration: 0.4), value: summary?.id)
         .sensoryFeedback(.selection, trigger: game.selected)
@@ -136,9 +133,6 @@ struct GameScreen: View {
     #endif
 
     private func replay() {
-        // Replaying a Simple Cards deck counts as another training play.
-        guard supporter.allows(.game(mode)) else { showsUnlock = true; return }
-        supporter.recordPlay(.game(mode))
         let next = DeckGame(mode: mode)
         summary = nil
         game = next

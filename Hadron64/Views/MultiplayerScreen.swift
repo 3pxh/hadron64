@@ -11,8 +11,6 @@ struct MultiplayerScreen: View {
     /// The collected set waiting to be claimed. The board is blocked until it is.
     @State private var pending: [Int]?
     @State private var drag: CGSize = .zero
-    @State private var showsUnlock = false
-    @Environment(Supporter.self) private var supporter
     @Environment(\.dismiss) private var dismiss
     @Environment(\.uiScale) private var s
 
@@ -69,7 +67,6 @@ struct MultiplayerScreen: View {
             Task { await stage(game) }
             #endif
         }
-        .sheet(isPresented: $showsUnlock) { SupportView(reason: .dailyLimit) }
         .animation(.spring(duration: 0.35), value: pending)
         .animation(.spring(duration: 0.4), value: game.isFinished)
         .sensoryFeedback(.selection, trigger: game.selected)
@@ -100,8 +97,6 @@ struct MultiplayerScreen: View {
     #endif
 
     private func replay() {
-        guard supporter.allows(.multiplayer(mode)) else { showsUnlock = true; return }
-        supporter.recordPlay(.multiplayer(mode))
         let next = DeckGame(mode: mode)
         scores = [:]
         pending = nil

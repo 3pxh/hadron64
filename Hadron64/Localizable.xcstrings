@@ -1840,124 +1840,6 @@
         }
       }
     },
-    "A one-time purchase supports the game and unlocks unlimited training and multiplayer." : {
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "شراء لمرة واحدة يدعم اللعبة ويفتح التدريب واللعب الجماعي بلا حدود."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ein einmaliger Kauf unterstützt das Spiel und schaltet unbegrenztes Training und Mehrspieler frei."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Una compra única apoya el juego y desbloquea entrenamiento y multijugador ilimitados."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un achat unique soutient le jeu et débloque l'entraînement et le multijoueur en illimité."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "एक बार की ख़रीद गेम का समर्थन करती है और असीमित अभ्यास और मल्टीप्लेयर अनलॉक करती है।"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pembelian satu kali mendukung game ini dan membuka latihan serta multipemain tanpa batas."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un acquisto una tantum sostiene il gioco e sblocca allenamento e multigiocatore illimitati."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一度きりの購入でゲームを応援でき、トレーニングとマルチプレイが無制限になります。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "한 번의 구매로 게임을 후원하고 훈련과 멀티플레이를 무제한으로 즐길 수 있습니다."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Een eenmalige aankoop steunt het spel en ontgrendelt onbeperkt trainen en multiplayer."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jednorazowy zakup wspiera grę i odblokowuje nielimitowany trening oraz grę wieloosobową."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Uma compra única apoia o jogo e libera treino e multijogador ilimitados."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Разовая покупка поддерживает игру и открывает неограниченные тренировки и мультиплеер."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การซื้อครั้งเดียวช่วยสนับสนุนเกม และปลดล็อกการฝึกซ้อมและโหมดหลายผู้เล่นได้ไม่จำกัด"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tek seferlik bir satın alma oyunu destekler ve sınırsız antrenman ile çok oyunculu modu açar."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Одноразова покупка підтримує гру й відкриває необмежені тренування та мультиплеєр."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Một lần mua duy nhất giúp ủng hộ trò chơi và mở khóa luyện tập cùng chế độ nhiều người không giới hạn."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一次性购买即可支持本游戏，并解锁无限次训练和多人模式。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "一次性購買即可支持本遊戲，並解鎖無限次訓練與多人模式。"
-          }
-        }
-      }
-    },
     "Add Friends" : {
       "localizations" : {
         "ar" : {
@@ -4920,124 +4802,6 @@
         }
       }
     },
-    "Each training mode is free %lld times a day, and multiplayer once a day. A one-time purchase unlocks unlimited play and supports the game.\n\nFree Play and Time Trial are always unlimited." : {
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "كل وضع تدريب مجاني %lld مرات يوميًا، واللعب الجماعي مرة واحدة يوميًا. شراء لمرة واحدة يفتح اللعب بلا حدود ويدعم اللعبة.\n\nاللعب الحر وضد الساعة بلا حدود دائمًا."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jeder Trainingsmodus ist %lld-mal am Tag kostenlos, Mehrspieler einmal am Tag. Ein einmaliger Kauf schaltet unbegrenztes Spielen frei und unterstützt das Spiel.\n\nFreies Spiel und Zeitrennen sind immer unbegrenzt."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cada modo de entrenamiento es gratis %lld veces al día, y el multijugador una vez al día. Una compra única desbloquea el juego ilimitado y apoya el juego.\n\nEl juego libre y la contrarreloj son siempre ilimitados."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chaque mode d'entraînement est gratuit %lld fois par jour, et le multijoueur une fois par jour. Un achat unique débloque le jeu illimité et soutient le jeu.\n\nLa partie libre et le contre-la-montre sont toujours illimités."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "हर अभ्यास मोड दिन में %lld बार मुफ़्त है, और मल्टीप्लेयर दिन में एक बार। एक बार की ख़रीद असीमित खेल अनलॉक करती है और गेम का समर्थन करती है।\n\nफ़्री प्ले और टाइम ट्रायल हमेशा असीमित हैं।"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Setiap mode latihan gratis %lld kali sehari, dan multipemain sekali sehari. Pembelian satu kali membuka permainan tanpa batas dan mendukung game ini.\n\nMain Bebas dan Lawan Waktu selalu tanpa batas."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ogni modalità di allenamento è gratuita %lld volte al giorno, il multigiocatore una volta al giorno. Un acquisto una tantum sblocca il gioco illimitato e sostiene il gioco.\n\nGioco libero e Contro il tempo sono sempre illimitati."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "各トレーニングは1日%lld回、マルチプレイは1日1回まで無料です。一度きりの購入で無制限に遊べるようになり、ゲームの応援にもなります。\n\nフリープレイとタイムアタックはいつでも無制限です。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "각 훈련 모드는 하루 %lld회, 멀티플레이는 하루 1회 무료입니다. 한 번 구매하면 무제한으로 플레이할 수 있고 게임을 후원하게 됩니다.\n\n자유 플레이와 타임 어택은 언제나 무제한입니다."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elke trainingsmodus is %lld keer per dag gratis, multiplayer één keer per dag. Een eenmalige aankoop ontgrendelt onbeperkt spelen en steunt het spel.\n\nVrij spel en Tijdrit zijn altijd onbeperkt."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Każdy tryb treningowy jest darmowy %lld razy dziennie, a gra wieloosobowa raz dziennie. Jednorazowy zakup odblokowuje grę bez limitu i wspiera grę.\n\nGra swobodna i Na czas są zawsze bez limitu."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cada modo de treino é grátis %lld vezes por dia, e o multijogador uma vez por dia. Uma compra única libera o jogo ilimitado e apoia o jogo.\n\nJogo livre e Contra o relógio são sempre ilimitados."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Каждый режим тренировки бесплатен %lld раза в день, а мультиплеер — один раз в день. Разовая покупка снимает ограничения и поддерживает игру.\n\nСвободная игра и игра на время всегда без ограничений."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แต่ละโหมดฝึกซ้อมเล่นฟรีได้วันละ %lld ครั้ง และโหมดหลายผู้เล่นวันละครั้ง การซื้อครั้งเดียวจะปลดล็อกการเล่นไม่จำกัดและช่วยสนับสนุนเกม\n\nเล่นอิสระและแข่งกับเวลาเล่นได้ไม่จำกัดเสมอ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Her antrenman modu günde %lld kez, çok oyunculu mod ise günde bir kez ücretsizdir. Tek seferlik bir satın alma sınırsız oyun açar ve oyunu destekler.\n\nSerbest Oyun ve Zamana Karşı her zaman sınırsızdır."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Кожен режим тренування безплатний %lld рази на день, а мультиплеєр — один раз на день. Одноразова покупка знімає обмеження й підтримує гру.\n\nВільна гра та гра на час завжди без обмежень."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mỗi chế độ luyện tập được chơi miễn phí %lld lần mỗi ngày, chế độ nhiều người một lần mỗi ngày. Một lần mua duy nhất mở khóa chơi không giới hạn và ủng hộ trò chơi.\n\nChơi tự do và Đua thời gian luôn không giới hạn."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "每种训练模式每天可免费玩 %lld 次，多人模式每天 1 次。一次性购买即可无限畅玩，并支持本游戏。\n\n自由模式和计时赛始终不限次数。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "每種訓練模式每天可免費玩 %lld 次，多人模式每天 1 次。一次性購買即可無限暢玩，並支持本遊戲。\n\n自由模式與計時賽始終不限次數。"
-          }
-        }
-      }
-    },
     "Easy" : {
       "localizations" : {
         "ar" : {
@@ -6927,6 +6691,124 @@
         }
       }
     },
+    "Hadron 64 is free, with every mode open and no ads. If you enjoy it, a tip helps keep it going." : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 مجانية، وكل الأوضاع مفتوحة وبلا إعلانات. إن أعجبتك، فالبقشيش يساعد على استمرارها."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 ist kostenlos, mit allen Modi und ohne Werbung. Wenn es dir gefällt, hilft ein Trinkgeld, es weiterzuführen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 es gratis, con todos los modos abiertos y sin anuncios. Si te gusta, una propina ayuda a mantenerlo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 est gratuit, avec tous les modes ouverts et sans pub. S'il vous plaît, un pourboire aide à le faire vivre."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 मुफ़्त है, सभी मोड खुले हैं और कोई विज्ञापन नहीं। अगर आपको पसंद आए, तो एक टिप इसे चलाए रखने में मदद करती है।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 gratis, semua mode terbuka dan tanpa iklan. Jika kamu suka, tip membantu game ini terus berjalan."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 è gratis, con tutte le modalità aperte e senza pubblicità. Se ti piace, una mancia aiuta a mantenerlo vivo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 は無料で、すべてのモードを広告なしで遊べます。気に入ったら、チップで応援していただけるとうれしいです。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64는 무료이며 모든 모드가 열려 있고 광고도 없습니다. 마음에 드셨다면 팁으로 게임을 응원해 주세요."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 is gratis, met alle spelvormen open en zonder advertenties. Vind je het leuk, dan helpt een fooi het spel verder."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 jest darmowy, ze wszystkimi trybami i bez reklam. Jeśli ci się podoba, napiwek pomaga go rozwijać."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 é gratuito, com todos os modos liberados e sem anúncios. Se você gosta, uma gorjeta ajuda a mantê-lo."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 бесплатна: все режимы открыты, рекламы нет. Если игра вам нравится, чаевые помогают ей жить."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 เล่นฟรี เปิดทุกโหมดและไม่มีโฆษณา ถ้าคุณชอบ ทิปเล็ก ๆ ช่วยให้เกมนี้ไปต่อได้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 ücretsizdir; tüm modlar açık ve reklam yok. Beğendiysen bir bahşiş oyunun sürmesine yardım eder."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 безкоштовна: усі режими відкриті, реклами немає. Якщо гра вам до вподоби, чайові допомагають їй жити."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 miễn phí, mở mọi chế độ và không quảng cáo. Nếu bạn thích, một khoản tip giúp trò chơi tiếp tục."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 免费，所有模式全部开放，没有广告。如果你喜欢，打赏可以帮助它继续下去。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 免費，所有模式全部開放，沒有廣告。如果你喜歡，打賞可以幫助它繼續下去。"
+          }
+        }
+      }
+    },
     "Hard" : {
       "localizations" : {
         "ar" : {
@@ -7755,6 +7637,7 @@
       }
     },
     "Loading…" : {
+      "extractionState" : "stale",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -9524,6 +9407,124 @@
         }
       }
     },
+    "Rate Hadron 64" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قيّم Hadron 64"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 bewerten"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valora Hadron 64"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noter Hadron 64"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 को रेट करें"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beri nilai Hadron 64"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valuta Hadron 64"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64を評価する"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64 평가하기"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beoordeel Hadron 64"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oceń Hadron 64"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avalie o Hadron 64"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оценить Hadron 64"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ให้คะแนน Hadron 64"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hadron 64'ü puanla"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оцінити Hadron 64"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đánh giá Hadron 64"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "给 Hadron 64 评分"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "為 Hadron 64 評分"
+          }
+        }
+      }
+    },
     "Remainder" : {
       "localizations" : {
         "ar" : {
@@ -9756,124 +9757,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "餘數配對"
-          }
-        }
-      }
-    },
-    "Restore Purchase" : {
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "استعادة الشراء"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kauf wiederherstellen"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Restaurar compra"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Restaurer l'achat"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ख़रीद पुनर्स्थापित करें"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pulihkan Pembelian"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ripristina acquisto"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "購入を復元"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "구입 내역 복원"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aankoop herstellen"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Przywróć zakup"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Restaurar compra"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Восстановить покупку"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "กู้คืนการซื้อ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Satın Alımı Geri Yükle"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Відновити покупку"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Khôi phục giao dịch"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "恢复购买"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "回復購買項目"
           }
         }
       }
@@ -12121,124 +12004,6 @@
         }
       }
     },
-    "Store unavailable" : {
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "المتجر غير متاح"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Store nicht verfügbar"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tienda no disponible"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Boutique indisponible"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "स्टोर उपलब्ध नहीं"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toko tidak tersedia"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Store non disponibile"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ストアを利用できません"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "스토어를 사용할 수 없음"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Winkel niet beschikbaar"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sklep niedostępny"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Loja indisponível"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Магазин недоступен"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ร้านค้าไม่พร้อมใช้งาน"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mağaza kullanılamıyor"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Магазин недоступний"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cửa hàng không khả dụng"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "商店不可用"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "商店無法使用"
-          }
-        }
-      }
-    },
     "Striped blue" : {
       "localizations" : {
         "ar" : {
@@ -12829,124 +12594,6 @@
         }
       }
     },
-    "Supporter" : {
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "داعم"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unterstützer"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Colaborador"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Soutien"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "समर्थक"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pendukung"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sostenitore"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "サポーター"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "후원자"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Supporter"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wspierający"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apoiador"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Вы поддержали игру"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ผู้สนับสนุน"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Destekçi"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ви підтримали гру"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Người ủng hộ"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "支持者"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "支持者"
-          }
-        }
-      }
-    },
     "Thank you" : {
       "localizations" : {
         "ar" : {
@@ -13065,120 +12712,120 @@
         }
       }
     },
-    "That's it for today" : {
+    "The tip didn't go through. Please try again." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "هذا كل شيء لليوم"
+            "value" : "لم يكتمل البقشيش. يُرجى المحاولة مرة أخرى."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das war's für heute"
+            "value" : "Das Trinkgeld hat nicht geklappt. Bitte versuch es noch einmal."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eso es todo por hoy"
+            "value" : "La propina no se completó. Inténtalo de nuevo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "C'est tout pour aujourd'hui"
+            "value" : "Le pourboire n'est pas passé. Veuillez réessayer."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "आज के लिए इतना ही"
+            "value" : "टिप नहीं भेजी जा सकी। कृपया फिर से कोशिश करें।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cukup untuk hari ini"
+            "value" : "Tip gagal dikirim. Silakan coba lagi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Per oggi è tutto"
+            "value" : "La mancia non è andata a buon fine. Riprova."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今日はここまで"
+            "value" : "チップを送れませんでした。もう一度お試しください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "오늘은 여기까지"
+            "value" : "팁을 보내지 못했습니다. 다시 시도해 주세요."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dat was het voor vandaag"
+            "value" : "De fooi is niet gelukt. Probeer het opnieuw."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To wszystko na dziś"
+            "value" : "Napiwek nie przeszedł. Spróbuj ponownie."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Por hoje é só"
+            "value" : "A gorjeta não foi concluída. Tente novamente."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На сегодня всё"
+            "value" : "Чаевые не прошли. Попробуйте ещё раз."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "วันนี้พอแค่นี้"
+            "value" : "ส่งทิปไม่สำเร็จ โปรดลองอีกครั้ง"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bugünlük bu kadar"
+            "value" : "Bahşiş gönderilemedi. Lütfen tekrar dene."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На сьогодні все"
+            "value" : "Чайові не пройшли. Спробуйте ще раз."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hôm nay vậy là đủ"
+            "value" : "Chưa gửi được tip. Vui lòng thử lại."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今天就到这里"
+            "value" : "打赏未完成，请重试。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今天就到這裡"
+            "value" : "打賞未完成，請重試。"
           }
         }
       }
@@ -13891,6 +13538,124 @@
         }
       }
     },
+    "Tips are unavailable right now." : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "البقشيش غير متاح الآن."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trinkgeld ist gerade nicht verfügbar."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las propinas no están disponibles ahora."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les pourboires sont indisponibles pour le moment."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "अभी टिप उपलब्ध नहीं है।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tip sedang tidak tersedia."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le mance non sono disponibili al momento."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在チップはご利用いただけません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지금은 팁을 보낼 수 없습니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fooien zijn nu niet beschikbaar."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Napiwki są teraz niedostępne."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "As gorjetas não estão disponíveis agora."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чаевые сейчас недоступны."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ตอนนี้ยังให้ทิปไม่ได้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bahşiş şu anda kullanılamıyor."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чайові зараз недоступні."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiện chưa thể gửi tip."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂时无法打赏。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暫時無法打賞。"
+          }
+        }
+      }
+    },
     "To" : {
       "localizations" : {
         "ar" : {
@@ -14363,124 +14128,6 @@
         }
       }
     },
-    "Training and multiplayer are unlimited. Your support keeps the game going." : {
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "التدريب واللعب الجماعي بلا حدود الآن. دعمك يُبقي اللعبة مستمرة."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Training und Mehrspieler sind unbegrenzt. Deine Unterstützung hält das Spiel am Leben."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "El entrenamiento y el multijugador son ilimitados. Tu apoyo mantiene vivo el juego."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'entraînement et le multijoueur sont illimités. Votre soutien fait vivre le jeu."
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "अभ्यास और मल्टीप्लेयर अब असीमित हैं। आपका समर्थन गेम को चलाए रखता है।"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Latihan dan multipemain kini tanpa batas. Dukunganmu membuat game ini terus berjalan."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Allenamento e multigiocatore sono illimitati. Il tuo sostegno mantiene vivo il gioco."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "トレーニングとマルチプレイが無制限になりました。あなたの応援がゲームを支えています。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "훈련과 멀티플레이가 무제한입니다. 여러분의 후원이 게임을 이어 갑니다."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trainen en multiplayer zijn onbeperkt. Jouw steun houdt het spel in leven."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trening i gra wieloosobowa są bez limitu. Twoje wsparcie utrzymuje grę przy życiu."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Treino e multijogador estão ilimitados. Seu apoio mantém o jogo vivo."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Тренировки и мультиплеер без ограничений. Ваша поддержка помогает игре жить."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "การฝึกซ้อมและโหมดหลายผู้เล่นไม่จำกัดแล้ว การสนับสนุนของคุณช่วยให้เกมนี้ดำเนินต่อไป"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Antrenman ve çok oyunculu mod sınırsız. Desteğin oyunu ayakta tutuyor."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Тренування та мультиплеєр без обмежень. Ваша підтримка допомагає грі жити."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Luyện tập và chế độ nhiều người đã không giới hạn. Sự ủng hộ của bạn giúp trò chơi tiếp tục."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "训练和多人模式已无限制。你的支持让游戏得以继续。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "訓練與多人模式已無限制。你的支持讓遊戲得以延續。"
-          }
-        }
-      }
-    },
     "Training · 5 cards" : {
       "comment" : "End of tutorial: start four-dot practice, which deals 5 cards",
       "localizations" : {
@@ -14718,6 +14365,124 @@
         }
       }
     },
+    "Try again" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أعد المحاولة"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erneut versuchen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reintentar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réessayer"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "फिर से कोशिश करें"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coba lagi"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riprova"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "再試行"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다시 시도"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opnieuw proberen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spróbuj ponownie"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tentar novamente"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторить"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลองอีกครั้ง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekrar dene"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спробувати ще"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thử lại"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重试"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重試"
+          }
+        }
+      }
+    },
     "Tutorial" : {
       "localizations" : {
         "ar" : {
@@ -14836,124 +14601,6 @@
         }
       }
     },
-    "Unlock · %@" : {
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "فتح · %@"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Freischalten · %@"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Desbloquear · %@"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Débloquer · %@"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "अनलॉक करें · %@"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buka · %@"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sblocca · %@"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "アンロック・%@"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "잠금 해제 · %@"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ontgrendel · %@"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Odblokuj · %@"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Desbloquear · %@"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открыть · %@"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ปลดล็อก · %@"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kilidi aç · %@"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Відкрити · %@"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mở khóa · %@"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "解锁 · %@"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "解鎖 · %@"
-          }
-        }
-      }
-    },
     "You" : {
       "localizations" : {
         "ar" : {
@@ -15068,6 +14715,124 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "你"
+          }
+        }
+      }
+    },
+    "Your tip keeps the game going. Thank you for playing." : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بقشيشك يُبقي اللعبة مستمرة. شكرًا لأنك تلعب."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dein Trinkgeld hält das Spiel am Leben. Danke fürs Spielen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu propina mantiene vivo el juego. Gracias por jugar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Votre pourboire fait vivre le jeu. Merci de jouer."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "आपकी टिप गेम को चलाए रखती है। खेलने के लिए धन्यवाद।"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tip darimu membuat game ini terus berjalan. Terima kasih sudah bermain."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La tua mancia mantiene vivo il gioco. Grazie per aver giocato."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "チップがゲームを支えています。遊んでくれてありがとう。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보내 주신 팁이 게임을 이어 갑니다. 플레이해 주셔서 감사합니다."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jouw fooi houdt het spel in leven. Bedankt voor het spelen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Twój napiwek utrzymuje grę przy życiu. Dziękujemy, że grasz."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sua gorjeta mantém o jogo vivo. Obrigado por jogar."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваши чаевые помогают игре жить. Спасибо, что играете."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทิปของคุณช่วยให้เกมนี้ไปต่อได้ ขอบคุณที่เล่น"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bahşişin oyunu ayakta tutuyor. Oynadığın için teşekkürler."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваші чайові допомагають грі жити. Дякуємо, що граєте."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Khoản tip của bạn giúp trò chơi tiếp tục. Cảm ơn bạn đã chơi."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的打赏让游戏得以继续。感谢你的游玩。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的打賞讓遊戲得以延續。感謝你的遊玩。"
           }
         }
       }

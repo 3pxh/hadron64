@@ -221,8 +221,6 @@ struct TutorialScreen: View {
     var onPlay: (GameMode) -> Void = { _ in }
 
     @State private var model = TutorialModel()
-    @State private var unlock: SupportView.Reason?
-    @Environment(Supporter.self) private var supporter
     @AppStorage("hasSeenTutorial") private var hasSeenTutorial = false
     @Environment(\.dismiss) private var dismiss
     @Environment(\.uiScale) private var s
@@ -277,7 +275,6 @@ struct TutorialScreen: View {
         .sensoryFeedback(trigger: model.showsCheck) { _, shown in shown ? .success : nil }
         .onAppear { model.start() }
         .onDisappear { hasSeenTutorial = true }
-        .sheet(item: $unlock) { SupportView(reason: $0) }
         .statusBarHidden()
     }
 
@@ -312,15 +309,6 @@ struct TutorialScreen: View {
                     Label("Training · 5 cards", systemImage: "dumbbell.fill")
                 }
                 .buttonStyle(MenuButtonStyle(filled: true))
-                .overlay(alignment: .topTrailing) {
-                    if supporter.isLocked(.game(.simple4)) {
-                        Image(systemName: "lock.fill")
-                            .font(.system(size: 11 * s, weight: .bold))
-                            .foregroundStyle(Palette.paper.opacity(0.7))
-                            .padding(10 * s)
-                            .allowsHitTesting(false)
-                    }
-                }
                 Button { play(.freePlay) } label: {
                     Label(GameMode.freePlay.title, systemImage: "infinity")
                 }
@@ -331,14 +319,7 @@ struct TutorialScreen: View {
         }
     }
 
-    /// Practice counts toward today's free training plays, like starting it from the menu.
     private func play(_ mode: GameMode) {
-        let next = Session.game(mode)
-        guard supporter.allows(next) else {
-            unlock = .dailyLimit
-            return
-        }
-        supporter.recordPlay(next)
         onPlay(mode)
     }
 }

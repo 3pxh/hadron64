@@ -1,6 +1,7 @@
 #!/bin/zsh
 # Captures raw App Store screenshots in every language, using the debug staging launch arguments, then frames them.
 # Usage: scripts/screenshots/capture.sh "iPhone 17 Pro Max" iphone [lang ...]
+#        (a simulator UDID also works, for when several runtimes have a device of that name)
 #        scripts/screenshots/capture.sh "iPad Pro 13-inch (M5)" ipad
 # Output: build/screenshots/<device>/<lang>/*.png (raw captures in build/screenshots/raw/...).
 set -e
@@ -12,11 +13,12 @@ langs=("$@")
 (( $#langs )) || langs=(en de fr es it pt-BR nl pl ru uk tr vi id th ja ko zh-Hans zh-Hant hi ar)
 bundle=com.hoqqanen.hadron64
 derived=build/derived-$kind
+if [[ $device == *-*-*-*-* ]]; then dest="id=$device"; else dest="name=$device"; fi
 
 xcrun simctl boot "$device" 2>/dev/null || true
 xcrun simctl bootstatus "$device" -b >/dev/null
 xcodebuild -project Hadron64.xcodeproj -scheme Hadron64 -configuration Debug \
-  -destination "platform=iOS Simulator,name=$device" -derivedDataPath $derived build -quiet
+  -destination "platform=iOS Simulator,$dest" -derivedDataPath $derived build -quiet
 xcrun simctl install "$device" $derived/Build/Products/Debug-iphonesimulator/Hadron64.app
 xcrun simctl status_bar "$device" override --time 9:41 --batteryState charged --batteryLevel 100 \
   --cellularBars 4 --wifiBars 3 --dataNetwork wifi
@@ -33,7 +35,9 @@ for lang in $langs; do
     xcrun simctl launch "$device" $bundle -AppleLanguages "($lang)" -AppleLocale "${lang/-/_}" \
       $tutorial -hidesFreePlayClock NO "$@" >/dev/null
     sleep $wait
-    xcrun simctl io "$device" screenshot "$raw/$name.png" >/dev/null 2>&1
+    # Via the temp folder: the simulator service may not be allowed to write into the project.
+    xcrun simctl io "$device" screenshot "${TMPDIR:-/tmp}/h64-$kind-shot.png" >/dev/null 2>&1
+    mv "${TMPDIR:-/tmp}/h64-$kind-shot.png" "$raw/$name.png"
   }
   shot 1-play          11 -debugScreen freePlay -debugFinds 4 -debugClock 141 -debugSelect 2
   shot 2-multiplayer   18 -debugScreen multiplayer -debugFinds 6

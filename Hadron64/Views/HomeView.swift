@@ -3,8 +3,7 @@ import SwiftUI
 struct HomeView: View {
     @State private var session: Session?
     @State private var path = NavigationPath()
-    @State private var supportReason: SupportView.Reason?
-    @Environment(Supporter.self) private var supporter
+    @State private var showsSupport = false
     @AppStorage("hasSeenTutorial") private var hasSeenTutorial = false
     @Environment(\.uiScale) private var s
 
@@ -36,19 +35,10 @@ struct HomeView: View {
                         }
                         .buttonStyle(MenuButtonStyle(filled: true))
 
-                        Button(action: openMultiplayer) {
+                        Button { session = .multiplayer(.freePlay) } label: {
                             Label("Multiplayer", systemImage: "person.2.fill")
                         }
                         .buttonStyle(MenuButtonStyle())
-                        .overlay(alignment: .topTrailing) {
-                            if supporter.isLocked(.multiplayer(.freePlay)) {
-                                Image(systemName: "lock.fill")
-                                    .font(.system(size: 11 * s, weight: .bold))
-                                    .foregroundStyle(Palette.muted)
-                                    .padding(10 * s)
-                                    .allowsHitTesting(false)
-                            }
-                        }
                     }
 
                     timeTrialRow
@@ -68,8 +58,8 @@ struct HomeView: View {
                 .frame(maxWidth: 420 * s)
                 .padding(.horizontal, 24)
 
-                Button { supportReason = .support } label: {
-                    Label(supporter.isUnlocked ? "Supporter" : "Support the Game", systemImage: "heart.fill")
+                Button { showsSupport = true } label: {
+                    Label("Support the Game", systemImage: "heart.fill")
                         .font(.rounded(16 * s, .semibold))
                         .foregroundStyle(Palette.muted)
                         .frame(minHeight: 44 * s)
@@ -96,8 +86,8 @@ struct HomeView: View {
             }
         }
         .sessionCover($session)
-        .sheet(item: $supportReason) { SupportView(reason: $0) }
-        // A Game Center activity (Games app deep link) asked for a mode; public modes aren't gated.
+        .sheet(isPresented: $showsSupport) { SupportView() }
+        // A Game Center activity (Games app deep link) asked for a mode.
         .onChange(of: GameCenterService.shared.requestedMode) { _, mode in
             guard let mode else { return }
             GameCenterService.shared.requestedMode = nil
@@ -114,21 +104,11 @@ struct HomeView: View {
             case "multiplayer"?: session = .multiplayer(.freePlay)
             case let m? where m.hasPrefix("multiplayer:"):   // e.g. `multiplayer:extraHard`
                 if let mode = GameMode(rawValue: String(m.dropFirst("multiplayer:".count))) { session = .multiplayer(mode) }
-            case "support"?: supportReason = .support
+            case "support"?: showsSupport = true
             case let m? where GameMode.playable.contains { $0.rawValue == m }: session = .game(GameMode(rawValue: m)!)
             default: break
             }
             #endif
-        }
-    }
-
-    /// Multiplayer is free once a day; after that it offers the unlock.
-    private func openMultiplayer() {
-        if supporter.allows(.multiplayer(.freePlay)) {
-            supporter.recordPlay(.multiplayer(.freePlay))
-            session = .multiplayer(.freePlay)
-        } else {
-            supportReason = .dailyLimit
         }
     }
 
@@ -184,8 +164,6 @@ private struct HeroCards: View {
 
 struct TrainingMenuView: View {
     @Binding var session: Session?
-    @Environment(Supporter.self) private var supporter
-    @State private var unlock: SupportView.Reason?
     @Environment(\.uiScale) private var s
 
     var body: some View {
@@ -197,7 +175,6 @@ struct TrainingMenuView: View {
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Palette.paper.ignoresSafeArea())
         .navigationTitle("Training")
-        .sheet(item: $unlock) { SupportView(reason: $0) }
     }
 
     private var menu: some View {
@@ -225,7 +202,6 @@ struct TrainingMenuView: View {
                     Label("Count the odd dots", systemImage: "circle.dotted")
                 }
                 .buttonStyle(MenuButtonStyle())
-                .overlay(alignment: .topTrailing) { lockBadge(.remainder) }
             }
             section("Tutorial", icon: "hand.point.up.left") {
                 Button { session = .tutorial } label: {
@@ -239,27 +215,7 @@ struct TrainingMenuView: View {
         .frame(maxWidth: .infinity)
     }
 
-    /// Starts a training mode, counting it toward today's free plays, or offers the unlock once they're used up.
-    private func open(_ s: Session) {
-        if supporter.allows(s) {
-            supporter.recordPlay(s)
-            session = s
-        } else {
-            unlock = .dailyLimit
-        }
-    }
-
-    /// Only shown once a mode's free plays for today are used up.
-    @ViewBuilder
-    private func lockBadge(_ session: Session) -> some View {
-        if supporter.isLocked(session) {
-            Image(systemName: "lock.fill")
-                .font(.system(size: 11 * s, weight: .bold))
-                .foregroundStyle(Palette.muted)
-                .padding(10 * s)
-                .allowsHitTesting(false)
-        }
-    }
+    private func open(_ s: Session) { session = s }
 
     private func section<Content: View>(_ title: LocalizedStringKey, icon: String, @ViewBuilder content: () -> Content) -> some View {
         VStack(alignment: .leading, spacing: 10 * s) {
@@ -279,7 +235,6 @@ private struct TrialOptionsButton<Card: View, Caption: View>: View {
     @ViewBuilder let card: Card
     @ViewBuilder let caption: Caption
     @State private var showsOptions = false
-    @Environment(Supporter.self) private var supporter
     @Environment(\.uiScale) private var s
 
     var body: some View {
@@ -292,15 +247,6 @@ private struct TrialOptionsButton<Card: View, Caption: View>: View {
         }
         .buttonStyle(MenuButtonStyle())
         .accessibilityLabel(mode.title)
-        .overlay(alignment: .topTrailing) {
-            if allLocked {
-                Image(systemName: "lock.fill")
-                    .font(.system(size: 11 * s, weight: .bold))
-                    .foregroundStyle(Palette.muted)
-                    .padding(10 * s)
-                    .allowsHitTesting(false)
-            }
-        }
         .popover(isPresented: $showsOptions) {
             options
                 .presentationCompactAdaptation(.popover)
@@ -319,8 +265,6 @@ private struct TrialOptionsButton<Card: View, Caption: View>: View {
         guard let trials = mode.trials else { return [.game(mode), .multiplayer(mode)] }
         return [.game(mode), .multiplayer(mode), .game(trials.easy), .game(trials.hard)]
     }
-
-    private var allLocked: Bool { sessions.allSatisfy(supporter.isLocked) }
 
     private var options: some View {
         VStack(spacing: 10 * s) {
@@ -351,11 +295,6 @@ private struct TrialOptionsButton<Card: View, Caption: View>: View {
                                 .font(.rounded(13 * s, .medium))
                                 .foregroundStyle(Palette.muted)
                         }
-                        if supporter.isLocked(option) {
-                            Image(systemName: "lock.fill")
-                                .font(.system(size: 11 * s, weight: .bold))
-                                .foregroundStyle(filled ? Palette.paper.opacity(0.7) : Palette.muted)
-                        }
                     }
                     .padding(.horizontal, 6 * s)
                 }
@@ -385,5 +324,5 @@ private struct TrialOptionsButton<Card: View, Caption: View>: View {
 }
 
 #Preview {
-    HomeView().environment(StatsStore(fileURL: nil)).environment(Supporter())
+    HomeView().environment(StatsStore(fileURL: nil)).environment(TipJar())
 }

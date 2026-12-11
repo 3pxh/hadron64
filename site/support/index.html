@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support · Hadron 64</title>
+<meta name="description" content="Help with Hadron 64: how to play, tips, privacy and contact.">
+<link rel="canonical" href="https://hadron64.com/support/">
+<meta name="theme-color" content="#F3EFE6">
+<meta name="apple-itunes-app" content="app-id=6825687801">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root { --paper: #F3EFE6; --ink: #1C1C1E; --muted: #8A857A; --faint: #D6D0C4; --blue: #004488;
+          --font: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 18px;
+         line-height: 1.55; -webkit-font-smoothing: antialiased;
+         padding: max(40px, env(safe-area-inset-top)) 20px max(48px, env(safe-area-inset-bottom)); }
+  main { max-width: 680px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+  header img { width: 64px; height: 64px; border-radius: 15px; box-shadow: 0 8px 24px rgba(28,28,30,.08); }
+  header a { text-decoration: none; }
+  h1 { margin: 0; font-size: 32px; font-weight: 700; }
+  .app { margin: 0; color: var(--muted); letter-spacing: .14em; font-size: 14px; font-weight: 700; }
+  h2 { margin: 36px 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .14em; color: var(--muted); text-transform: uppercase; }
+  h3 { margin: 20px 0 4px; font-size: 18px; }
+  p { margin: 0 0 10px; }
+  ul { padding-left: 22px; margin: 6px 0 10px; }
+  a { color: var(--blue); }
+  .contact { padding: 18px 20px; border-radius: 18px; background: #fff; border: 1px solid var(--faint); }
+  footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="/"><img src="/img/icon-512.png" alt="Hadron 64"></a>
+    <div><p class="app">HADRON 64</p><h1>Support</h1></div>
+  </header>
+  <div class="contact"><p style="margin:0">Questions, bugs, ideas? Write to us: <span class="email">(enable JavaScript to see our email)</span></p></div>
+
+  <h2>How to play</h2>
+  <p>Tap cards to pick them. When every dot on the cards you picked shows up an even number of times (twice, four times, or not at all), you've found a set and the cards clear. Sets have three to seven cards. Seven cards are always on the table, and seven cards always hide at least one set.</p>
+  <p>The tutorial (Home → How to play) teaches the rule in four short steps. You can play it again any time.</p>
+
+  <h3>I can't find a set</h3>
+  <ul>
+    <li>Look for the small ones first: three cards where two of them together make the third.</li>
+    <li>In Free Play, the lightbulb gives a hint: first the size of a set, then one card in it (or one card that isn't).</li>
+    <li>Hinted games still count in Statistics, but not toward your records.</li>
+  </ul>
+
+  <h3>Modes</h3>
+  <ul>
+    <li><b>Free Play</b>: clear a deck at your own pace.</li>
+    <li><b>Time Trial</b>: Easy, Medium or Hard. Each set adds time to the clock.</li>
+    <li><b>Multiplayer</b>: two to four players share one iPhone or iPad. Slide each set to whoever found it.</li>
+    <li><b>Training</b>: Simple Cards (fewer dots), Remainder (read the odd dots at a glance) and Extra Hard (shaded backgrounds, eight cards).</li>
+  </ul>
+
+  <h2>Tips</h2>
+  <p>Hadron 64 is free: every mode, no limits, no ads. The $1, $3 and $5 tips under Support the Game (bottom of the home screen) unlock nothing; they support the game.</p>
+  <ul>
+    <li><b>Refunds</b> are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+  </ul>
+
+  <h2>Your progress</h2>
+  <p>Statistics are stored on your device only. Deleting the app deletes them.</p>
+
+  <h2>Privacy</h2>
+  <p>Hadron 64 collects nothing. Read the <a href="/privacy/">privacy policy</a>.</p>
+  <footer>
+    <p><a href="/">Hadron 64</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privacy</a></p>
+  </footer>
+</main>
+<script>
+  // Decode the address at runtime so it never appears in the HTML source.
+  document.querySelectorAll(".email").forEach(function (el) {
+    var addr = atob("aGFkcm9uNjRAM3B4aC5jb20="), a = document.createElement("a");
+    a.href = "mailto:" + addr + "?subject=Hadron%2064"; a.textContent = addr; el.replaceWith(a);
+  });
+</script>
+</body>
+</html>

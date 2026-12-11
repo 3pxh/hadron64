@@ -1,33 +1,57 @@
 {
-  "identifier" : "6B0F6C2E-2A43-4C1B-9E55-6A1D2F0C6401",
-  "nonRenewingSubscriptions" : [
-
-  ],
-  "products" : [
+  "identifier": "6B0F6C2E-2A43-4C1B-9E55-6A1D2F0C6401",
+  "nonRenewingSubscriptions": [],
+  "products": [
     {
-      "displayPrice" : "2.99",
-      "familyShareable" : true,
-      "internalID" : "6740000001",
-      "localizations" : [
+      "displayPrice": "1.00",
+      "familyShareable": false,
+      "internalID": "6825717791",
+      "localizations": [
         {
-          "description" : "Support the game and unlock unlimited training.",
-          "displayName" : "Supporter",
-          "locale" : "en_US"
+          "description": "A small tip to support the game.",
+          "displayName": "A Small Set",
+          "locale": "en_US"
         }
       ],
-      "productID" : "com.hoqqanen.hadron64.supporter",
-      "referenceName" : "Supporter",
-      "type" : "NonConsumable"
+      "productID": "com.hoqqanen.hadron64.tip1",
+      "referenceName": "Tip $1",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "3.00",
+      "familyShareable": false,
+      "internalID": "6825717793",
+      "localizations": [
+        {
+          "description": "A generous tip to support the game.",
+          "displayName": "A Big Set",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.hoqqanen.hadron64.tip3",
+      "referenceName": "Tip $3",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "5.00",
+      "familyShareable": false,
+      "internalID": "6825717795",
+      "localizations": [
+        {
+          "description": "A big tip to support the game.",
+          "displayName": "A Full Deck",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.hoqqanen.hadron64.tip5",
+      "referenceName": "Tip $5",
+      "type": "Consumable"
     }
   ],
-  "settings" : {
-
-  },
-  "subscriptionGroups" : [
-
-  ],
-  "version" : {
-    "major" : 3,
-    "minor" : 0
+  "settings": {},
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
   }
 }

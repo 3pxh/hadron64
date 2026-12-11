@@ -10,8 +10,7 @@
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-<!-- Replace APP_ID (the number in your App Store URL) here and in APP_STORE_URL below. -->
-<meta name="apple-itunes-app" content="app-id=APP_ID">
+<meta name="apple-itunes-app" content="app-id=6825687801">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hadron64.com/">
@@ -191,7 +190,7 @@
       <a class="badge" href="#" data-app-store aria-label="Download on the App Store">
         <img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="162" height="54" onerror="this.outerHTML='<span class=badge-fallback>Download on the App Store</span>'">
       </a>
-      <p class="fine">Free to play. One optional purchase to unlock unlimited training and multiplayer.</p>
+      <p class="fine">Free, with every mode unlocked. Optional tips support the game.</p>
     </div>
     <div class="phone">
       <video src="/media/preview.mp4" poster="/media/poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Gameplay preview"></video>
@@ -225,7 +224,7 @@
     <div class="shots">
       <figure><img src="/img/1-play.webp" alt="Free Play with two cards selected" loading="lazy" width="660" height="1434"><figcaption><strong>Free Play.</strong>Clear the deck at your own pace. Hints only if you ask.</figcaption></figure>
       <figure><img src="/img/2-multiplayer.webp" alt="Multiplayer table with a score strip on each edge" loading="lazy" width="660" height="1434"><figcaption><strong>Play around one phone.</strong>Up to four players. Slide each set to whoever found it.</figcaption></figure>
-      <figure><img src="/img/3-timetrial.webp" alt="Time Trial with 42 seconds on the clock" loading="lazy" width="660" height="1434"><figcaption><strong>Hard means hard.</strong>Twenty seconds on the clock. Each set buys ten more.</figcaption></figure>
+      <figure><img src="/img/3-timetrial.webp" alt="Time Trial with 42 seconds on the clock" loading="lazy" width="660" height="1434"><figcaption><strong>Hard means hard.</strong>Twenty seconds on the clock. Each set buys five more.</figcaption></figure>
       <figure><img src="/img/4-stats.webp" alt="Statistics with a histogram of find times and a trend chart" loading="lazy" width="660" height="1434"><figcaption><strong>Every find, timed.</strong>Watch yourself get faster, deck after deck.</figcaption></figure>
       <figure><img src="/img/6-remainder.webp" alt="Remainder training drill" loading="lazy" width="660" height="1434"><figcaption><strong>Train each skill.</strong>Drills like Remainder teach you to read the odd dots at a glance.</figcaption></figure>
       <figure><img src="/img/9-home.webp" alt="Home screen" loading="lazy" width="660" height="1434"><figcaption><strong>Learn by doing.</strong>A wordless tutorial in four short steps. Game Center leaderboards and achievements.</figcaption></figure>
@@ -248,14 +247,13 @@
     <p>Hadron 64 collects no personal data. There are no ads, analytics or tracking. Your statistics are stored only on your device. Leaderboards and achievements go through Apple’s Game Center, and purchases are handled by the App Store; neither shares your personal information with us.</p>
   </div>
   <div class="foot-row">
-    <span>© <span id="year">2026</span> Hadron 64</span>
+    <span>© <span id="year">2026</span> Hadron 64 · <a href="/support/">Support</a> · <a href="/privacy/">Privacy policy</a></span>
     <span>Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</span>
   </div>
 </footer>
 
 <script>
-  // Replace APP_ID with the number from your App Store URL (apps.apple.com/app/id1234567890).
-  const APP_STORE_URL = "https://apps.apple.com/app/idAPP_ID";
+  const APP_STORE_URL = "https://apps.apple.com/app/id6825687801";
   document.querySelectorAll("[data-app-store]").forEach(a => a.href = APP_STORE_URL);
   document.getElementById("year").textContent = new Date().getFullYear();
 

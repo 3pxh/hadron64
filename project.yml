@@ -12,6 +12,8 @@ settings:
     LOCALIZATION_PREFERS_STRING_CATALOGS: YES
     MARKETING_VERSION: "1.0"
     CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: 4H25332LKW
+    CODE_SIGN_STYLE: Automatic
 targets:
   Hadron64:
     type: application
@@ -33,6 +35,8 @@ targets:
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown]
         UIRequiresFullScreen: true
+        # No encryption beyond Apple's own HTTPS, so TestFlight and App Review don't ask.
+        ITSAppUsesNonExemptEncryption: false
         # Needed once Game Center friends are enabled (see docs/GAMECENTER.md).
         NSGKFriendListUsageDescription: See how your friends' times compare to yours.
     settings:

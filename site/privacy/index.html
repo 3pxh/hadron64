@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy · Hadron 64</title>
+<meta name="description" content="Hadron 64 collects no personal data.">
+<link rel="canonical" href="https://hadron64.com/privacy/">
+<meta name="theme-color" content="#F3EFE6">
+<meta name="apple-itunes-app" content="app-id=6825687801">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root { --paper: #F3EFE6; --ink: #1C1C1E; --muted: #8A857A; --faint: #D6D0C4; --blue: #004488;
+          --font: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font); font-size: 18px;
+         line-height: 1.55; -webkit-font-smoothing: antialiased;
+         padding: max(40px, env(safe-area-inset-top)) 20px max(48px, env(safe-area-inset-bottom)); }
+  main { max-width: 680px; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+  header img { width: 64px; height: 64px; border-radius: 15px; box-shadow: 0 8px 24px rgba(28,28,30,.08); }
+  header a { text-decoration: none; }
+  h1 { margin: 0; font-size: 32px; font-weight: 700; }
+  .app { margin: 0; color: var(--muted); letter-spacing: .14em; font-size: 14px; font-weight: 700; }
+  h2 { margin: 36px 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .14em; color: var(--muted); text-transform: uppercase; }
+  h3 { margin: 20px 0 4px; font-size: 18px; }
+  p { margin: 0 0 10px; }
+  ul { padding-left: 22px; margin: 6px 0 10px; }
+  a { color: var(--blue); }
+  .contact { padding: 18px 20px; border-radius: 18px; background: #fff; border: 1px solid var(--faint); }
+  footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="/"><img src="/img/icon-512.png" alt="Hadron 64"></a>
+    <div><p class="app">HADRON 64</p><h1>Privacy</h1></div>
+  </header>
+  <p><b>Hadron 64 collects no personal data.</b> There are no accounts, no ads, no analytics and no tracking. The app doesn't talk to any server of ours.</p>
+
+  <h2>On your device</h2>
+  <ul>
+    <li><b>Statistics</b> (games, find times, settings) are saved on your iPhone or iPad only. Deleting the app deletes them.</li>
+    <li><b>Multiplayer</b> happens on one device. Nothing is sent anywhere.</li>
+  </ul>
+
+  <h2>Apple services</h2>
+  <ul>
+    <li><b>Game Center</b>: if you're signed in, your scores, achievements and Game Center name go to Apple's leaderboards under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. We don't receive your personal information.</li>
+    <li><b>Tips</b> are processed by Apple. We never see your payment details.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Because we collect nothing, we collect nothing from children either.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this ever changes, we'll update this page first. Last updated December 11, 2026.</p>
+  <div class="contact"><p style="margin:0">Questions, bugs, ideas? Write to us: <span class="email">(enable JavaScript to see our email)</span></p></div>
+  <footer>
+    <p><a href="/">Hadron 64</a> · <a href="/support/">Support</a> · <a href="/privacy/">Privacy</a></p>
+  </footer>
+</main>
+<script>
+  // Decode the address at runtime so it never appears in the HTML source.
+  document.querySelectorAll(".email").forEach(function (el) {
+    var addr = atob("aGFkcm9uNjRAM3B4aC5jb20="), a = document.createElement("a");
+    a.href = "mailto:" + addr + "?subject=Hadron%2064"; a.textContent = addr; el.replaceWith(a);
+  });
+</script>
+</body>
+</html>

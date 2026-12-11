@@ -20,6 +20,8 @@
 	<string>$(MARKETING_VERSION)</string>
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>NSGKFriendListUsageDescription</key>
 	<string>See how your friends' times compare to yours.</string>
 	<key>UILaunchScreen</key>

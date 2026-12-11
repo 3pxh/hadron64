@@ -9,7 +9,7 @@ import UIKit
 /// Everything here is a no-op while `isEnabled` is false, so the app builds and runs without the
 /// Game Center capability or App Store Connect records existing yet.
 @Observable @MainActor
-final class GameCenterService: NSObject, GKGameCenterControllerDelegate, GKLocalPlayerListener {
+final class GameCenterService: NSObject, GKGameCenterControllerDelegate {
     static let shared = GameCenterService()
 
     /// Flip to true after: (1) adding the Game Center capability to the Hadron64 target,
@@ -25,6 +25,8 @@ final class GameCenterService: NSObject, GKGameCenterControllerDelegate, GKLocal
     @ObservationIgnored private var reportedPercent: [String: Double]?
     /// The latest score submission, so the results screen can read ranks after it lands.
     @ObservationIgnored private var pendingSubmit: Task<Void, Never>?
+    /// The registered `ActivityListener` (iOS 26), kept alive here.
+    @ObservationIgnored private var activityListener: GKLocalPlayerListener?
 
     // MARK: Authentication
 
@@ -48,7 +50,11 @@ final class GameCenterService: NSObject, GKGameCenterControllerDelegate, GKLocal
             GKAccessPoint.shared.isActive = isAuthenticated
             if isAuthenticated && !wasAuthenticated {
                 // Activities arrive through the listener.
-                GKLocalPlayer.local.register(self)
+                if #available(iOS 26.0, *), activityListener == nil {
+                    let listener = ActivityListener()
+                    activityListener = listener
+                    GKLocalPlayer.local.register(listener)
+                }
                 loadAchievementProgress()
             }
         }
@@ -208,17 +214,9 @@ final class GameCenterService: NSObject, GKGameCenterControllerDelegate, GKLocal
 
     // MARK: Activities (iOS 26)
 
-    /// A player tapped one of our activities in the Games app or Game Center: open its mode.
-    @available(iOS 26.0, *)
-    nonisolated func player(_ player: GKPlayer, wantsToPlay activity: GKGameActivity,
-                            completionHandler: @escaping (Bool) -> Void) {
-        let id = activity.activityDefinition.identifier
-        let raw = activity.properties[GameCenterCatalog.Activity.modeKey]
-        Task { @MainActor in
-            let mode = GameCenterCatalog.activity(id: id)?.mode ?? raw.flatMap(GameMode.init(rawValue:))
-            requestedMode = mode
-            completionHandler(mode != nil)
-        }
+    /// A Game Center activity asked for `mode`; `HomeView` opens it.
+    fileprivate func open(_ mode: GameMode) {
+        requestedMode = mode
     }
 
     // MARK: Helpers
@@ -233,4 +231,21 @@ final class GameCenterService: NSObject, GKGameCenterControllerDelegate, GKLocal
 
 extension StatsStore {
     var gameCenterHistory: GameCenterCatalog.History { .init(games: games, events: events) }
+}
+
+/// Receives Game Center activities. A separate iOS 26 class because `GKLocalPlayerListener` includes
+/// `GKGameActivityListener` in the iOS 26 SDK, and an iOS 26-only witness on an iOS 17 class doesn't compile.
+@available(iOS 26.0, *)
+private final class ActivityListener: NSObject, GKLocalPlayerListener {
+    /// A player tapped one of our activities in the Games app or Game Center: open its mode.
+    func player(_ player: GKPlayer, wantsToPlay activity: GKGameActivity,
+                completionHandler: @escaping (Bool) -> Void) {
+        let id = activity.activityDefinition.identifier
+        let raw = activity.properties[GameCenterCatalog.Activity.modeKey]
+        Task { @MainActor in
+            let mode = GameCenterCatalog.activity(id: id)?.mode ?? raw.flatMap(GameMode.init(rawValue:))
+            if let mode { GameCenterService.shared.open(mode) }
+            completionHandler(mode != nil)
+        }
+    }
 }

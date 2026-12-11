@@ -72,7 +72,7 @@ enum GameMode: String, Codable, CaseIterable, Identifiable, Hashable {
     /// so the board always has its full deal and the game ends only when the clock does.
     var hasEndlessDeck: Bool { isTimeTrial }
 
-    /// Training modes are limited per day without the supporter unlock (see `Supporter`).
+    /// Training modes: everything but Free Play and the main Time Trials.
     var isTraining: Bool {
         switch self {
         case .freePlay, .timeTrialEasy, .timeTrialMedium, .timeTrialHard: false

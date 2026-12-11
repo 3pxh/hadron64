@@ -8,19 +8,20 @@ struct Hadron64App: App {
         #endif
         return StatsStore()
     }()
-    @State private var supporter = Supporter()
+    @State private var tipJar = TipJar()
 
     var body: some Scene {
         WindowGroup {
             HomeView()
                 .environment(stats)
-                .environment(supporter)
+                .environment(tipJar)
                 .adaptiveScale()
                 .preferredColorScheme(.light)
                 .tint(Palette.ink)
                 // GameCenter: authenticate as early as possible so the access point and
                 // score submission are ready by the first finished game. No-op until enabled.
                 .task { GameCenterService.shared.authenticate(stats: stats) }
+                .task { tipJar.start() }
         }
     }
 }
