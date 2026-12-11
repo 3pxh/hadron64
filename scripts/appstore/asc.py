@@ -62,15 +62,29 @@ def _auth():
     return _token
 
 
+def _open(req, timeout):
+    """urlopen, retrying dropped connections (not HTTP errors) a few times."""
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+            if attempt == 4:
+                raise
+            print(f"  network error ({e}), retrying")
+            time.sleep(3 * (attempt + 1))
+
+
 def call(method, path, data=None, ok=()):
     """`path` starts with /v1/ or /v2/. Returns parsed JSON, or None for an HTTP code listed in `ok`."""
     r = urllib.request.Request(API + path, method=method,
                                data=json.dumps(data).encode() if data is not None else None,
                                headers={"Authorization": "Bearer " + _auth(), "Content-Type": "application/json"})
     try:
-        with urllib.request.urlopen(r, timeout=120) as resp:
-            body = resp.read()
-            return json.loads(body) if body else {}
+        body = _open(r, 120)
+        return json.loads(body) if body else {}
     except urllib.error.HTTPError as e:
         if e.code in ok:
             return None
@@ -97,7 +111,7 @@ def upload_asset(data, operations):
         req = urllib.request.Request(op["url"], data=data[op["offset"]:op["offset"] + op["length"]], method=op["method"])
         for h in op["requestHeaders"]:
             req.add_header(h["name"], h["value"])
-        urllib.request.urlopen(req, timeout=300).read()
+        _open(req, 300)
     return hashlib.md5(data).hexdigest()
 
 
