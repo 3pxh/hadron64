@@ -74,6 +74,18 @@ Output: `build/screenshots/<iphone|ipad>/<language>/1-play.png … 9-home.png`, 
 (`scripts/screenshots/captions.json`). The first three appear in search results: gameplay, multiplayer,
 Time Trial. The uploader replaces a set only when its files changed.
 
+## Header and search results images
+
+Product page creative assets (https://developer.apple.com/app-store/asset-best-practices/): the Header
+(21:9, 3840×1646, key art inside 1646×661 at x 1097, y 493) and Search Results (3:2, 3840×2560, key art inside
+2168×1030 at x 836, y 765), PNG without alpha. Ours: the home screen's three fanned cards (a set) beside the
+first screenshot's caption ("One rule." and its line), localized, mirrored for Arabic.
+
+```sh
+swift scripts/appstore/make_teasers.swift build/appstore/teasers     # every language (or list some)
+python3 scripts/appstore/upload_teasers.py --apply                    # asset library → each localization
+```
+
 ## App preview (optional, not uploaded)
 
 `scripts/screenshots/record_preview.sh` → `build/appstore/app-preview-iphone-6.9.mp4` (886×1920, 30fps).
